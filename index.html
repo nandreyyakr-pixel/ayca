@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Caca's Bloom</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- ICON -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<!-- SWIPER (SLIDER PRO) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h2>🌸 caca's bloom</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Categories</a>
+    <a href="#">Review</a>
+  </nav>
+
+  <div class="icons">
+    <i class="fas fa-search" onclick="toggleSearch()"></i>
+    <i class="fas fa-shopping-cart"></i>
+    <i class="fas fa-user" onclick="toggleLogin()"></i>
+  </div>
+</header>
+
+<div class="search-box" id="searchBox">
+  <input type="text" id="searchInput" placeholder="Cari bunga..." onkeyup="searchProduct()">
+</div>
+
+<!-- LOGIN POPUP -->
+<div class="login" id="loginBox">
+  <h3>Login Now</h3>
+  <input type="email" placeholder="email">
+  <input type="password" placeholder="password">
+  <button>Login</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Fresh Flower For You</h1>
+  <p>Bunga cantik & fresh setiap hari 🌸</p>
+  <button class="btn-hero">Shop Now</button>
+</section>
+
+<!-- FEATURES -->
+<section>
+<h2 class="title">Our <span>Features</span></h2>
+
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide card">🌷 Fresh Flower</div>
+    <div class="swiper-slide card">🚚 Free Delivery</div>
+    <div class="swiper-slide card">💳 Easy Payment</div>
+    <div class="swiper-slide card">🌹 Premium</div>
+  </div>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section>
+<h2 class="title">Our <span>Products</span></h2>
+
+<div class="container">
+  <div class="row justify-content-center">
+
+     <div class="col-md-4 mb-4 product-item" data-name="rose">
+      <div class="card text-center">
+  <img src="rose.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Rose</h5>
+    <p class="card-text">RP 50.000</p>
+    <button class="btn-cart" onclick="addToCart('Rose',50000)">Add To Cart</button>
+  </div>
+ </div>
+</div>
+
+     <div class="col-md-4 mb-4 product-item" data-name="tulip">
+      <div class="card text-center">
+  <img src="tulip.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Tulip</h5>
+    <p class="card-text">RP 60.000</p>
+    <button class="btn-cart" onclick="addToCart('Tulip',60000)">Add To Cart</button>
+  </div>
+ </div>
+</div>
+
+     <div class="col-md-4 mb-4 product-item" data-name="daisy">
+      <div class="card text-center">
+  <img src="daisy.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Daisy</h5>
+    <p class="card-text">RP 40.000</p>
+    <button class="btn-cart" onclick="addToCart('Daisy',40000)">Add To Cart</button>
+  </div>
+ </div> 
+</div>
+
+<div class="container">
+  <div class="row justify-content-center">
+
+   <div class="col-md-4 mb-4 product-item" data-name="lily">
+      <div class="card text-center">
+  <img src="lily.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Lily</h5>
+    <p class="card-text">RP 90.000</p>
+    <button class="btn-cart" onclick="addToCart('Lily',90000)">Add To Cart</button>
+  </div>
+ </div> 
+</div>
+
+   <div class="col-md-4 mb-4 product-item" data-name="babys breath">
+      <div class="card text-center">
+  <img src="Baby's Breath.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Baby's Breath</h5>
+    <p class="card-text">RP 80.000</p>
+    <button class="btn-cart" onclick="addToCart('Babys Breath',80000)">Add To Cart</button>
+  </div>
+ </div>
+</div>
+
+ <div class="col-md-4 mb-4 product-item" data-name="sunflower">
+      <div class="card text-center">
+  <img src="sunflower3.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Sunflower</h5>
+    <p class="card-text">RP 100.000</p>
+    <button class="btn-cart" onclick="addToCart('Sunflower',100000)">Add To Cart</button>
+  </div>
+ </div>
+</div>
+
+<div class="container">
+  <div class="row justify-content-center">
+
+ <div class="col-md-4 mb-4 product-item" data-name="peony">
+      <div class="card text-center">
+  <img src="peony.jpg" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Peony</h5>
+    <p class="card-text">RP 120.000</p>
+    <button class="btn-cart" onclick="addToCart('Peony',120000)">Add To Cart</button>
+  </div>
+ </div>
+</div>
+
+ <div class="col-md-4 mb-4 product-item" data-name="lavender">
+      <div class="card text-center">
+  <img src="lavender3.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">lavender</h5>
+    <p class="card-text">RP 150.000</p>
+    <button class="btn-cart" onclick="addToCart('lavender',150000)">Add To Cart</button>
+  </div>
+ </div>
+</div>
+
+ <div class="col-md-4 mb-4 product-item" data-name="aster">
+      <div class="card text-center">
+  <img src="aster3.png" class="card-img-top" alt="..." style="width: 18rem; height: 20 rem;">
+  <div class="card-body">
+    <h5 class="card-title">Aster</h5>
+    <p class="card-text">RP 70.000</p>
+    <button class="btn-cart" onclick="addToCart('Aster',70000)">Add To Cart</button>
+  </div>
+ </div>
+</div>
+
+  </div>
+</div>
+</section>
+
+<!-- CATEGORY -->
+<section>
+<h2 class="title">Our <span>Categories</span></h2>
+
+<div class="category">
+  <div class="box">🌹 Bouquet</div>
+  <div class="box">🌷 Wedding</div>
+  <div class="box">🌸 Decoration</div>
+  <div class="box">💐 Gift</div>
+</div>
+</section>
+
+<!-- REVIEW -->
+<section class="review">
+  <h2 class="title">Customer <span>Review</span></h2>
+
+  <div class="review-container">
+
+    <div class="review-box">
+      <p>"Bunganya fresh banget, wangi dan cantik!"</p>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <h3>Kitty</h3>
+    </div>
+
+    <div class="review-box">
+      <p>"Pengiriman cepat, packaging rapi 💖"</p>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <h3>Naren</h3>
+    </div>
+
+    <div class="review-box">
+      <p>"Suka banget sama bouquetnya 😍"</p>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <h3>Fahruddin</h3>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
+
+<!-- FOOTER -->
+<footer class="body">
+  <div class="footer-container">
+    <div>
+      <h3>caca's bloom</h3>
+      <p>Fresh flower everyday</p>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>08123456789</p>
+      <p>caca@gmail.com</p>
+    </div>
+
+    <div>
+      <h3>Links</h3>
+      <p>Home</p>
+      <p>Products</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+
+<div class="cart" id="cartBox">
+  <h2>Keranjang 🛒</h2>
+
+  <div id="cartItems"></div>
+
+  <h3>Total: Rp <span id="total">0</span></h3>
+
+  <button onclick="openCheckout()">Checkout</button>
+</div>
+
+<div class="checkout" id="checkoutBox">
+  <h2>Checkout</h2>
+
+  <input type="text" placeholder="Nama">
+  <input type="text" placeholder="Alamat">
+  <input type="text" placeholder="No HP">
+
+  <button onclick="orderNow()">Order Now</button>
+</div>
+
